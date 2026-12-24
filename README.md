@@ -68,8 +68,7 @@ Universiti Teknologi Malaysia (UTM)
 ## 🖼️ 02 | EVENT HIGHLIGHT
 
 <p align="center">
-  <img src="./Industry Talk 1 Official Webinar Poster" width="65%" alt="Industry Talk 1 Official Webinar Poster"/>
-</p>
+<img src="./webinar-poster.jpg" width="65%" alt="Industry Talk 1 Official Webinar Poster">
 
 <p align="center">
   <i>An industry sharing session exploring the relationship between technological expertise, business understanding and leadership.</i>

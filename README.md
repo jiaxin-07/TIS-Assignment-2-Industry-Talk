@@ -68,7 +68,7 @@ Universiti Teknologi Malaysia (UTM)
 ## 🖼️ 02 | EVENT HIGHLIGHT
 
 <p align="center">
-  <img src="./industry-talk-1-poster.jpeg" width="65%" alt="Industry Talk 1 Official Webinar Poster"/>
+  <img src="./Industry Talk 1 Official Webinar Poster" width="65%" alt="Industry Talk 1 Official Webinar Poster"/>
 </p>
 
 <p align="center">
